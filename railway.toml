@@ -1,0 +1,12 @@
+# Railway Config-as-Code — BOT-ULTRA-VODFOEN
+# التوثيق: https://docs.railway.com/reference/config-as-code
+# Railway هيستخدم الـ Dockerfile مباشرة (وفيه ENTRYPOINT يصلح صلاحيات الـ volume).
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+numReplicas = 1
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10

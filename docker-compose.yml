@@ -1,0 +1,20 @@
+services:
+  vodafone-bot:
+    build: .
+    container_name: vodafone-bot
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      BOT_DATA_DIR: /data
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - bot_data:/data
+    stop_grace_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  bot_data:

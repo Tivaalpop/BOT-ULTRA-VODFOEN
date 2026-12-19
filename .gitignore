@@ -1,0 +1,50 @@
+# أسرار — ممنوع رفعها نهائياً
+.env
+.env.*
+!.env.example
+*.key
+secret.key
+*.pem
+*.p12
+*.pfx
+
+# ملاحظات محلية
+notes*.txt
+*.bak
+
+# بيانات التشغيل
+data/
+database.db
+database.db-wal
+database.db-shm
+*.db
+*.sqlite
+*.sqlite3
+*.log
+run.log
+
+# بايثون
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# بيئات التطوير
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# حزم
+*.zip
+*.tar.gz
